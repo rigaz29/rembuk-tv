@@ -3,6 +3,7 @@
     "id": "bbc_live_event",
     "name": "BBC LIVE EVENT",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/BBC.svg/512px-BBC.svg.png",
     "url": "https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -10,6 +11,7 @@
     "id": "bbc_one",
     "name": "BBC ONE",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/BBC_One_2021.svg/512px-BBC_One_2021.svg.png",
     "url": "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -17,6 +19,7 @@
     "id": "bbc_two",
     "name": "BBC TWO",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/BBC_Two_2021.svg/512px-BBC_Two_2021.svg.png",
     "url": "https://vs-cmaf-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -24,6 +27,7 @@
     "id": "bbc_three",
     "name": "BBC THREE",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/BBC_Three_2021.svg/512px-BBC_Three_2021.svg.png",
     "url": "https://pub-c3-b6-thdow-bbc.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:bbc_three_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -31,6 +35,7 @@
     "id": "bbc_four",
     "name": "BBC FOUR",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/BBC_Four_2021.svg/512px-BBC_Four_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -38,6 +43,7 @@
     "id": "cbbc",
     "name": "CBBC",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/CBBC_2021.svg/512px-CBBC_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:cbbc_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -45,6 +51,7 @@
     "id": "cbeebies",
     "name": "Cbeebies",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Cbeebies_2021.svg/512px-Cbeebies_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -52,6 +59,7 @@
     "id": "bbc_scotland",
     "name": "BBC Scotland",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/BBC_Scotland_2021.svg/512px-BBC_Scotland_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -59,6 +67,7 @@
     "id": "bbc_news",
     "name": "BBC News",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/BBC_News_2021.svg/512px-BBC_News_2021.svg.png",
     "url": "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -66,6 +75,7 @@
     "id": "bbc_parliament",
     "name": "BBC Parliament",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/BBC_Parliament_2021.svg/512px-BBC_Parliament_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -73,6 +83,7 @@
     "id": "bbc_alba",
     "name": "BBC Alba",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BBC_Alba_2021.svg/512px-BBC_Alba_2021.svg.png",
     "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_alba/pc_hd_abr_v2.mpd",
     "type": "dash"
   },
@@ -80,6 +91,7 @@
     "id": "s4c",
     "name": "S4C",
     "group": "United Kingdom",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/S4C_2024.svg/512px-S4C_2024.svg.png",
     "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd",
     "type": "dash"
   }
