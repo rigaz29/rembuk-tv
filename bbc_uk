@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bbc_live_event",
+    "name": "BBC LIVE EVENT",
+    "group": "United Kingdom",
+    "url": "https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_one",
+    "name": "BBC ONE",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_two",
+    "name": "BBC TWO",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_three",
+    "name": "BBC THREE",
+    "group": "United Kingdom",
+    "url": "https://pub-c3-b6-thdow-bbc.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:bbc_three_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_four",
+    "name": "BBC FOUR",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "cbbc",
+    "name": "CBBC",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:cbbc_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "cbeebies",
+    "name": "Cbeebies",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_scotland",
+    "name": "BBC Scotland",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_news",
+    "name": "BBC News",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_parliament",
+    "name": "BBC Parliament",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "bbc_alba",
+    "name": "BBC Alba",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_alba/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  },
+  {
+    "id": "s4c",
+    "name": "S4C",
+    "group": "United Kingdom",
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd",
+    "type": "dash"
+  }
+]
